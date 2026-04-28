@@ -9,13 +9,11 @@ import PIL.ImageDraw
 
 
 def gauss(rand: random.Random, mu, sigma):
-    if sigma == 0:
-        return mu
-    return rand.gauss(mu, sigma)
+    pass
 
 
 def count_bands(mode: str) -> int:
-    return sum(not c.islower() for c in mode)
+    pass
 
 
 # You may think dynamic attribute attachment is a more pythonic solution, but,
@@ -36,19 +34,19 @@ class Page(object):
         self.num = num
 
     def draw(self):
-        return PIL.ImageDraw.Draw(self.image)
+        pass
 
     def matrix(self):
-        return self.image.load()
+        pass
 
     def size(self) -> Tuple[int, int]:
-        return self.image.size
+        pass
 
     def width(self) -> int:
-        return self.image.width
+        pass
 
     def height(self) -> int:
-        return self.image.height
+        pass
 
 
 class NumericOrderedSet(collections.abc.Collection):
@@ -74,16 +72,11 @@ class NumericOrderedSet(collections.abc.Collection):
         """This has no effect and would return False if the item is not equal to
         privileged and already present. Otherwise, it will adds the item and
         returns True."""
-        if item != self._privileged and item in self._set:
-            return False
-        self._set.add(item)
-        self._array.append(item)
-        return True
+        pass
 
     def add_privileged(self) -> None:
         """Equivalent to add(privileged)"""
-        self._set.add(self._privileged)
-        self._array.append(self._privileged)
+        pass
 
     def __contains__(self, item) -> bool:
         return item in self._set
@@ -92,15 +85,14 @@ class NumericOrderedSet(collections.abc.Collection):
         return iter(self._array)
 
     def clear(self) -> None:
-        self._set.clear()
-        self._array = array.array(self._typecode)
+        pass
 
     def __len__(self) -> int:
         """The length of ordered sequence"""
         return len(self._array)
 
     def typecode(self) -> str:
-        return self._typecode
+        pass
 
     def privileged(self):
-        return self._privileged
+        pass

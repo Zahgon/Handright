@@ -141,164 +141,139 @@ class Template(object):
                 and self._perturb_theta_sigma == other._perturb_theta_sigma)
 
     def set_background(self, background: PIL.Image.Image) -> None:
-        self._background = background
+        pass
 
     def set_line_spacing(self, line_spacing: Optional[int] = None) -> None:
-        if line_spacing is None:
-            self._line_spacing = self._font.size
-        else:
-            self._line_spacing = line_spacing
+        pass
 
     def set_font(self, font) -> None:
-        self._font = font
+        pass
 
     def set_fill(self, fill=None) -> None:
-        if fill is None:
-            n_bands = count_bands(self._background.mode)
-            if n_bands == 1:
-                self._fill = 0
-            else:
-                self._fill = (0,) * n_bands
-        else:
-            self._fill = fill
+        pass
 
     def set_left_margin(self, left_margin: int = _DEFAULT_LEFT_MARGIN) -> None:
-        self._left_margin = left_margin
+        pass
 
     def set_top_margin(self, top_margin: int = _DEFAULT_TOP_MARGIN) -> None:
-        self._top_margin = top_margin
+        pass
 
     def set_right_margin(
             self, right_margin: int = _DEFAULT_RIGHT_MARGIN
     ) -> None:
-        self._right_margin = right_margin
+        pass
 
     def set_bottom_margin(
             self, bottom_margin: int = _DEFAULT_BOTTOM_MARGIN
     ) -> None:
-        self._bottom_margin = bottom_margin
+        pass
 
     def set_word_spacing(
             self, word_spacing: int = _DEFAULT_WORD_SPACING
     ) -> None:
-        self._word_spacing = word_spacing
+        pass
 
     def set_features(self, features: Set = _DEFAULT_FEATURES) -> None:
-        self._features = features
+        pass
 
     def set_line_spacing_sigma(
             self, line_spacing_sigma: Optional[float] = None
     ) -> None:
-        if line_spacing_sigma is None:
-            self._line_spacing_sigma = self._font.size / 32
-        else:
-            self._line_spacing_sigma = line_spacing_sigma
+        pass
 
     def set_font_size_sigma(
             self, font_size_sigma: Optional[float] = None
     ) -> None:
-        if font_size_sigma is None:
-            self._font_size_sigma = self._font.size / 64
-        else:
-            self._font_size_sigma = font_size_sigma
+        pass
 
     def set_word_spacing_sigma(
             self, word_spacing_sigma: Optional[float] = None
     ) -> None:
-        if word_spacing_sigma is None:
-            self._word_spacing_sigma = self._font.size / 32
-        else:
-            self._word_spacing_sigma = word_spacing_sigma
+        pass
 
     def set_start_chars(self, start_chars: str = _DEFAULT_START_CHARS) -> None:
-        self._start_chars = start_chars
+        pass
 
     def set_end_chars(self, end_chars: str = _DEFAULT_END_CHARS) -> None:
-        self._end_chars = end_chars
+        pass
 
     def set_perturb_x_sigma(
             self, perturb_x_sigma: Optional[float] = None
     ) -> None:
-        if perturb_x_sigma is None:
-            self._perturb_x_sigma = self._font.size / 32
-        else:
-            self._perturb_x_sigma = perturb_x_sigma
+        pass
 
     def set_perturb_y_sigma(
             self, perturb_y_sigma: Optional[float] = None
     ) -> None:
-        if perturb_y_sigma is None:
-            self._perturb_y_sigma = self._font.size / 32
-        else:
-            self._perturb_y_sigma = perturb_y_sigma
+        pass
 
     def set_perturb_theta_sigma(
             self, perturb_theta_sigma: float = _DEFAULT_PERTURB_THETA_SIGMA
     ) -> None:
-        self._perturb_theta_sigma = perturb_theta_sigma
+        pass
 
     def get_background(self) -> PIL.Image.Image:
-        return self._background
+        pass
 
     def get_line_spacing(self) -> int:
-        return self._line_spacing
+        pass
 
     def get_font(self):
-        return self._font
+        pass
 
     def get_fill(self):
-        return self._fill
+        pass
 
     def get_left_margin(self) -> int:
-        return self._left_margin
+        pass
 
     def get_top_margin(self) -> int:
-        return self._top_margin
+        pass
 
     def get_right_margin(self) -> int:
-        return self._right_margin
+        pass
 
     def get_bottom_margin(self) -> int:
-        return self._bottom_margin
+        pass
 
     def get_word_spacing(self) -> int:
-        return self._word_spacing
+        pass
 
     def get_features(self) -> Set:
-        return self._features
+        pass
 
     def get_line_spacing_sigma(self) -> float:
-        return self._line_spacing_sigma
+        pass
 
     def get_font_size_sigma(self) -> float:
-        return self._font_size_sigma
+        pass
 
     def get_word_spacing_sigma(self) -> float:
-        return self._word_spacing_sigma
+        pass
 
     def get_start_chars(self) -> str:
-        return self._start_chars
+        pass
 
     def get_end_chars(self) -> str:
-        return self._end_chars
+        pass
 
     def get_perturb_x_sigma(self) -> float:
-        return self._perturb_x_sigma
+        pass
 
     def get_perturb_y_sigma(self) -> float:
-        return self._perturb_y_sigma
+        pass
 
     def get_perturb_theta_sigma(self) -> float:
-        return self._perturb_theta_sigma
+        pass
 
     def get_size(self) -> Tuple[int, int]:
-        return self.get_background().size
+        pass
 
     def release_font_resource(self) -> None:
         """This method should be called before pickling corresponding instances.
         After that, the font property will become unavailable.
         """
-        self.set_font(None)
+        pass
 
     def __repr__(self) -> str:
         class_name = type(self).__name__
@@ -325,4 +300,4 @@ class Template(object):
 
 
 def copy_templates(templates: Iterable[Template]) -> Tuple[Template, ...]:
-    return tuple(map(copy.copy, templates))
+    pass
